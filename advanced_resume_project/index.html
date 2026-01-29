@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chirenjeevi DJ | Professional Resume</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="logo">CJ Productions</div>
+            <button id="close-sidebar" class="close-btn">&times;</button>
+        </div>
+
+        <!-- Sector Selector -->
+        <div class="sector-selector">
+            <label for="resume-sector">TARGET SECTOR</label>
+            <select id="resume-sector" class="minimal-select">
+                <option value="all">General (All Skills)</option>
+                <option value="it">IT & Software Dev</option>
+                <option value="retail">Retail & Operations</option>
+                <option value="finance">Finance & Data</option>
+            </select>
+        </div>
+
+        <div class="nav-links">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#summary" class="nav-link">Summary</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#education" class="nav-link">Education</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+            <a href="#languages" class="nav-link">Languages</a>
+            <a href="#competencies" class="nav-link">Competencies</a>
+            <a href="#availability" class="nav-link">Availability</a>
+        </div>
+        <div class="sidebar-footer">
+            <button id="theme-toggle" class="minimal-btn" style="margin-bottom: 10px;">
+                <i class="fas fa-moon"></i> Theme
+            </button>
+            <button id="download-btn" class="minimal-btn"><i class="fas fa-file-download"></i> Download PDF</button>
+        </div>
+    </nav>
+
+    <!-- Hamburger Button -->
+    <div class="menu-toggle" id="menu-toggle">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+
+    <main class="content-wrapper" id="resume-content">
+
+        <!-- HEADER / HERO -->
+        <section id="home" class="page-section active-section">
+            <div class="hero-content">
+                <h1 class="hero-name">CHIRENJEEVI DJ</h1>
+                <div class="dynamic-subtitles">
+                    <p class="subtitle" data-sector="it">Software Developer | AI Enthusiast</p>
+                    <p class="subtitle" data-sector="retail" style="display:none">Retail Operations Specialist | SAP
+                        User</p>
+                    <p class="subtitle" data-sector="finance" style="display:none">Data Analyst | Finance Operations</p>
+                    <p class="subtitle" data-sector="all">IT Professional | Software Developer | SAP Operations</p>
+                </div>
+
+                <div class="contact-line">
+                    <a href="tel:+919363963852" class="contact-link">+91 9363963852</a>
+                    <span class="separator">|</span>
+                    <a href="mailto:chirenjeevi7616@gmail.com" class="contact-link">chirenjeevi7616@gmail.com</a>
+                    <span class="separator">|</span>
+                    <span class="contact-text">Vellore, TN, India</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SUMMARY -->
+        <section id="summary" class="simple-card page-section">
+            <h2 class="section-title">PROFESSIONAL SUMMARY</h2>
+            <div class="section-content">
+                <p data-sector="all">Results-driven IT professional and B.Sc Computer Science graduate with 1+ year of
+                    hands-on experience in enterprise IT operations, system administration, and retail technology
+                    management.</p>
+                <p data-sector="it" class="sector-specific"><strong>IT Focus:</strong> Passionate Software Developer
+                    proficient in Python, Kotlin, and AI integration. Experienced in building secure mobile apps and
+                    automation tools.</p>
+                <p data-sector="retail" class="sector-specific"><strong>Retail Focus:</strong> Expert in SAP Retail
+                    systems, POS infrastructure, and inventory management with a 95% issue resolution rate.</p>
+                <p data-sector="finance" class="sector-specific"><strong>Finance Focus:</strong> Strong background in
+                    transaction processing, ledger management, data accuracy, and financial reporting tools.</p>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section id="experience" class="simple-card page-section">
+            <h2 class="section-title">EXPERIENCE</h2>
+            <div class="timeline-minimal">
+                <div class="timeline-block">
+                    <div class="timeline-header">
+                        <span class="timeline-date">June 2024 – July 2025</span>
+                        <h3 class="role-title">Customer Service Associate – IT Operations</h3>
+                        <h4 class="company-name">Reliance Smart Point (Reliance Retail) | Vellore</h4>
+                    </div>
+                    <ul class="timeline-details">
+                        <li data-sector="all,retail,finance">Managed and administered SAP retail management systems and
+                            point-of-sale (POS) infrastructure.</li>
+                        <li data-sector="all,it">Resolved 50+ hardware and software issues monthly with 95%+
+                            first-contact resolution rate.</li>
+                        <li data-sector="all,retail,finance">Supported 50+ daily checkout transactions across multiple
+                            terminals and inventory integration.</li>
+                        <li data-sector="all,it">Coordinated system updates, patches, and troubleshooting with IT team.
+                        </li>
+                        <li data-sector="all,retail,finance">Hands-on experience with SAP POS integration, inventory
+                            tracking, and transaction processing.</li>
+                        <li data-sector="all,it,retail">Implemented maintenance procedures, resulting in reduced
+                            downtime.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section id="education" class="simple-card page-section">
+            <h2 class="section-title">EDUCATION</h2>
+            <div class="edu-block">
+                <div class="edu-top">
+                    <h3 class="degree-title">Bachelor of Science in Computer Science (B.Sc CS)</h3>
+                    <span class="edu-time">Exp. 2026</span>
+                </div>
+                <h4 class="school-name">Kanchi Shri Krishna College of Arts and Science</h4>
+                <p class="grade-text">Performance: <strong>82% (8.2/10 GPA)</strong></p>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" class="page-section">
+            <h2 class="section-title">TECHNICAL SKILLS</h2>
+            <div class="skills-grid-clean">
+                <span class="skill-pill" data-sector="all,it">Python</span>
+                <span class="skill-pill" data-sector="all,it">Java</span>
+                <span class="skill-pill" data-sector="all,it">Kotlin</span>
+                <span class="skill-pill" data-sector="all,it">HTML/CSS/JS</span>
+                <span class="skill-pill" data-sector="all,it">Android Studio</span>
+                <span class="skill-pill" data-sector="all,it">Git/GitHub</span>
+                <span class="skill-pill" data-sector="all,it">AWS Foundation</span>
+                <span class="skill-pill" data-sector="all,it">AI/LLM Integration</span>
+
+                <span class="skill-pill" data-sector="all,retail,finance">SAP (ERP)</span>
+                <span class="skill-pill" data-sector="all,retail,finance">POS Systems</span>
+                <span class="skill-pill" data-sector="all,retail">Inventory Mgmt</span>
+                <span class="skill-pill" data-sector="all,retail">Retail Ops</span>
+
+                <span class="skill-pill" data-sector="all,finance">Data Analysis</span>
+                <span class="skill-pill" data-sector="all,finance">Excel/Spreadsheets</span>
+                <span class="skill-pill" data-sector="all,finance">Ledger Mgmt</span>
+                <span class="skill-pill" data-sector="all,it">System Admin</span>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="page-section">
+            <h2 class="section-title">PROJECTS</h2>
+            <div class="projects-list-clean">
+
+                <div class="project-item" data-sector="all,it">
+                    <div class="project-header">
+                        <h3>AI Smart Glasses</h3>
+                        <div class="tech-stack">Artificial Intelligence, IoT, CV</div>
+                    </div>
+                    <p>Wearable AI technology integrating real-time object recognition and voice assistance. Designed
+                        for accessibility and hands-free information retrieval.</p>
+                </div>
+
+                <div class="project-item" data-sector="all,it,education">
+                    <div class="project-header">
+                        <h3>Skill Gap Analyser</h3>
+                        <div class="tech-stack">Web Dev, Analytics, APIs</div>
+                    </div>
+                    <p>Web application that analyzes user resumes against job descriptions to identify missing skills.
+                        Recommends personalized learning paths.</p>
+                </div>
+
+                <div class="project-item" data-sector="all,it">
+                    <div class="project-header">
+                        <h3>Secure Chat Application</h3>
+                        <div class="tech-stack">Kotlin, Android, Security</div>
+                    </div>
+                    <p>Secure messaging platform with encryption protocols and user authentication.</p>
+                </div>
+
+                <div class="project-item" data-sector="all,it,finance">
+                    <div class="project-header">
+                        <h3>Passport Generator</h3>
+                        <div class="tech-stack">Python, Automation</div>
+                    </div>
+                    <p>Automated utility for passport data processing and validation.</p>
+                </div>
+
+                <div class="project-item" data-sector="all,finance">
+                    <div class="project-header">
+                        <h3>Family Ledger</h3>
+                        <div class="tech-stack">Python, Finance, DB</div>
+                    </div>
+                    <p>Expense tracking system with transaction recording and data persistence.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section id="certifications" class="page-section">
+            <h2 class="section-title">CERTIFICATIONS</h2>
+            <ul class="cert-list-clean">
+                <li>Cloud Computing Fundamentals – Hand in Hand Company</li>
+                <li>Java Programming – MSME Certification</li>
+                <li>Microsoft Office Suite – Mastery</li>
+                <li>Generative AI Fundamentals</li>
+                <li>Python Programming Specialization</li>
+            </ul>
+        </section>
+
+        <!-- LANGUAGES -->
+        <section id="languages" class="page-section">
+            <h2 class="section-title">LANGUAGES</h2>
+            <div class="lang-row">
+                <span class="lang-text"><strong>Tamil</strong> (Native)</span>
+                <span class="separator">/</span>
+                <span class="lang-text"><strong>Telugu</strong> (Professional)</span>
+                <span class="separator">/</span>
+                <span class="lang-text"><strong>English</strong> (Professional)</span>
+            </div>
+        </section>
+
+        <!-- COMPETENCIES -->
+        <section id="competencies" class="simple-card page-section">
+            <h2 class="section-title">COMPETENCIES</h2>
+            <p><strong>Technical:</strong> System Administration, Enterprise Software (SAP/ERP), IT Operations,
+                Full-Stack Dev, Database Mgmt.</p>
+            <p><strong>Professional:</strong> Problem-Solving, Cross-functional Collaboration, Customer Service
+                Excellence (95% Resolution Rate).</p>
+        </section>
+
+        <!-- AVAILABILITY -->
+        <section id="availability" class="simple-card page-section">
+            <h2 class="section-title">AVAILABILITY</h2>
+            <p>Available immediately. Open to relocation. Open to Hybrid/Remote/On-site roles.</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
